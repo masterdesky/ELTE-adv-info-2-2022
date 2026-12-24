@@ -71,3 +71,5 @@ dkms.conf
 *.ptx
 *.cubin
 *.fatbin
+
+.ipynb_checkpoints/
